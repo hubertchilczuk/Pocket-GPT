@@ -1,0 +1,21 @@
+{
+  "vocab_size": 8000,
+  "min_frequency": 2,
+  "special_tokens": [
+    "<|pad|>",
+    "<|endoftext|>",
+    "<|unk|>",
+    "<|fim_prefix|>",
+    "<|fim_middle|>",
+    "<|fim_suffix|>",
+    "<|fim_pad|>",
+    "<|repo_name|>",
+    "<|file_sep|>",
+    "<|mask|>"
+  ],
+  "add_prefix_space": false,
+  "normalization": "NFC",
+  "end_of_word_suffix": null,
+  "show_progress": true,
+  "description": "pocket-GPT byte-level BPE tokenizer (English + code)"
+}
