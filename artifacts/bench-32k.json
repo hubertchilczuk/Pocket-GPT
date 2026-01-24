@@ -1,0 +1,552 @@
+{
+  "tokenizer_path": "artifacts\\tokenizer-32k\\tokenizer.json",
+  "vocab_size": 32000,
+  "compression": {
+    "n_documents": 8,
+    "n_chars": 1856,
+    "n_bytes": 1889,
+    "n_tokens": 743,
+    "chars_per_token": 2.498,
+    "bytes_per_token": 2.5424,
+    "tokens_per_kb": 402.7697
+  },
+  "per_sample": {
+    "english_technical": {
+      "n_chars": 322,
+      "n_bytes": 322,
+      "n_tokens": 56,
+      "chars_per_token": 5.75,
+      "bytes_per_token": 5.75,
+      "roundtrip_exact": true
+    },
+    "python_code": {
+      "n_chars": 213,
+      "n_bytes": 213,
+      "n_tokens": 110,
+      "chars_per_token": 1.9364,
+      "bytes_per_token": 1.9364,
+      "roundtrip_exact": true
+    },
+    "json": {
+      "n_chars": 184,
+      "n_bytes": 184,
+      "n_tokens": 89,
+      "chars_per_token": 2.0674,
+      "bytes_per_token": 2.0674,
+      "roundtrip_exact": true
+    },
+    "yaml": {
+      "n_chars": 185,
+      "n_bytes": 185,
+      "n_tokens": 91,
+      "chars_per_token": 2.033,
+      "bytes_per_token": 2.033,
+      "roundtrip_exact": true
+    },
+    "sql": {
+      "n_chars": 242,
+      "n_bytes": 242,
+      "n_tokens": 105,
+      "chars_per_token": 2.3048,
+      "bytes_per_token": 2.3048,
+      "roundtrip_exact": true
+    },
+    "markdown": {
+      "n_chars": 211,
+      "n_bytes": 211,
+      "n_tokens": 87,
+      "chars_per_token": 2.4253,
+      "bytes_per_token": 2.4253,
+      "roundtrip_exact": true
+    },
+    "stackoverflow_qa": {
+      "n_chars": 330,
+      "n_bytes": 332,
+      "n_tokens": 105,
+      "chars_per_token": 3.1429,
+      "bytes_per_token": 3.1619,
+      "roundtrip_exact": true
+    },
+    "unicode_mix": {
+      "n_chars": 169,
+      "n_bytes": 200,
+      "n_tokens": 100,
+      "chars_per_token": 1.69,
+      "bytes_per_token": 2.0,
+      "roundtrip_exact": true
+    }
+  },
+  "speed": [
+    {
+      "name": "english_technical",
+      "n_documents": 256,
+      "n_chars": 82432,
+      "repeats": 3,
+      "encode_ms_median": 6.838300032541156,
+      "decode_ms_median": 1.8485999898985028,
+      "encode_docs_per_s": 37436.20472658155,
+      "encode_chars_per_s": 12054457.92195926,
+      "decode_docs_per_s": 138483.17721458804,
+      "decode_chars_per_s": 44591583.06309734
+    },
+    {
+      "name": "python_code",
+      "n_documents": 256,
+      "n_chars": 54528,
+      "repeats": 3,
+      "encode_ms_median": 7.6015000231564045,
+      "decode_ms_median": 3.653299994766712,
+      "encode_docs_per_s": 33677.56353616375,
+      "encode_chars_per_s": 7173321.033202878,
+      "decode_docs_per_s": 70073.6321590659,
+      "decode_chars_per_s": 14925683.649881039
+    },
+    {
+      "name": "json",
+      "n_documents": 256,
+      "n_chars": 47104,
+      "repeats": 3,
+      "encode_ms_median": 6.385899963788688,
+      "decode_ms_median": 2.8085000813007355,
+      "encode_docs_per_s": 40088.319806393876,
+      "encode_chars_per_s": 7376250.844376473,
+      "decode_docs_per_s": 91151.85778504075,
+      "decode_chars_per_s": 16771941.832447497
+    },
+    {
+      "name": "yaml",
+      "n_documents": 256,
+      "n_chars": 47360,
+      "repeats": 3,
+      "encode_ms_median": 6.88060000538826,
+      "decode_ms_median": 2.7916000690311193,
+      "encode_docs_per_s": 37206.05758211843,
+      "encode_chars_per_s": 6883120.65269191,
+      "decode_docs_per_s": 91703.68020833655,
+      "decode_chars_per_s": 16965180.83854226
+    },
+    {
+      "name": "sql",
+      "n_documents": 256,
+      "n_chars": 61952,
+      "repeats": 3,
+      "encode_ms_median": 7.1220999816432595,
+      "decode_ms_median": 3.1449999660253525,
+      "encode_docs_per_s": 35944.45467766853,
+      "encode_chars_per_s": 8698558.031995784,
+      "decode_docs_per_s": 81399.04698426198,
+      "decode_chars_per_s": 19698569.3701914
+    },
+    {
+      "name": "markdown",
+      "n_documents": 256,
+      "n_chars": 54016,
+      "repeats": 3,
+      "encode_ms_median": 6.25390000641346,
+      "decode_ms_median": 2.6726999785751104,
+      "encode_docs_per_s": 40934.456856916244,
+      "encode_chars_per_s": 8637170.396809328,
+      "decode_docs_per_s": 95783.29107350111,
+      "decode_chars_per_s": 20210274.416508734
+    },
+    {
+      "name": "stackoverflow_qa",
+      "n_documents": 256,
+      "n_chars": 84480,
+      "repeats": 3,
+      "encode_ms_median": 8.324699942022562,
+      "decode_ms_median": 3.2238001003861427,
+      "encode_docs_per_s": 30751.85914001874,
+      "encode_chars_per_s": 10148113.516206184,
+      "decode_docs_per_s": 79409.39016948869,
+      "decode_chars_per_s": 26205098.755931266
+    },
+    {
+      "name": "unicode_mix",
+      "n_documents": 256,
+      "n_chars": 43264,
+      "repeats": 3,
+      "encode_ms_median": 5.456700106151402,
+      "decode_ms_median": 3.1163000967353582,
+      "encode_docs_per_s": 46914.801073895964,
+      "encode_chars_per_s": 7928601.381488417,
+      "decode_docs_per_s": 82148.6994362918,
+      "decode_chars_per_s": 13883130.204733314
+    }
+  ],
+  "token_length_histogram": {
+    "1": 128,
+    "2": 1424,
+    "3": 3371,
+    "4": 3893,
+    "5": 3610,
+    "6": 3493,
+    "7": 3248,
+    "8": 3021,
+    "9": 2716,
+    "10": 2336,
+    "11": 1827,
+    "12": 1200,
+    "13": 791,
+    "14": 501,
+    "15": 252,
+    "16": 121,
+    "17": 37,
+    "18": 21,
+    "19": 5,
+    "20": 3,
+    "21": 2
+  },
+  "vocab_inspection": {
+    "size": 32000,
+    "first": [
+      [
+        "<|pad|>",
+        0
+      ],
+      [
+        "<|endoftext|>",
+        1
+      ],
+      [
+        "<|unk|>",
+        2
+      ],
+      [
+        "<|fim_prefix|>",
+        3
+      ],
+      [
+        "<|fim_middle|>",
+        4
+      ],
+      [
+        "<|fim_suffix|>",
+        5
+      ],
+      [
+        "<|fim_pad|>",
+        6
+      ],
+      [
+        "<|repo_name|>",
+        7
+      ],
+      [
+        "<|file_sep|>",
+        8
+      ],
+      [
+        "<|mask|>",
+        9
+      ],
+      [
+        "!",
+        10
+      ],
+      [
+        "\"",
+        11
+      ],
+      [
+        "#",
+        12
+      ],
+      [
+        "$",
+        13
+      ],
+      [
+        "%",
+        14
+      ],
+      [
+        "&",
+        15
+      ],
+      [
+        "'",
+        16
+      ],
+      [
+        "(",
+        17
+      ],
+      [
+        ")",
+        18
+      ],
+      [
+        "*",
+        19
+      ],
+      [
+        "+",
+        20
+      ],
+      [
+        ",",
+        21
+      ],
+      [
+        "-",
+        22
+      ],
+      [
+        ".",
+        23
+      ],
+      [
+        "/",
+        24
+      ]
+    ],
+    "last": [
+      [
+        "elabor",
+        31975
+      ],
+      [
+        "Ġnatively",
+        31976
+      ],
+      [
+        "adversary",
+        31977
+      ],
+      [
+        "ĠFixed",
+        31978
+      ],
+      [
+        "parties",
+        31979
+      ],
+      [
+        "Ġelectronically",
+        31980
+      ],
+      [
+        "Ġmonadic",
+        31981
+      ],
+      [
+        "Ġexperimented",
+        31982
+      ],
+      [
+        "DEX",
+        31983
+      ],
+      [
+        "Enhanced",
+        31984
+      ],
+      [
+        "EI",
+        31985
+      ],
+      [
+        "VER",
+        31986
+      ],
+      [
+        "immediately",
+        31987
+      ],
+      [
+        "Ġclumping",
+        31988
+      ],
+      [
+        "Ġspecialists",
+        31989
+      ],
+      [
+        "Ġheteroscedastic",
+        31990
+      ],
+      [
+        "ĠContact",
+        31991
+      ],
+      [
+        "Ġcoinciding",
+        31992
+      ],
+      [
+        "Ġvibrating",
+        31993
+      ],
+      [
+        "Ġjustice",
+        31994
+      ],
+      [
+        "Ġharmonically",
+        31995
+      ],
+      [
+        "ĠAlternative",
+        31996
+      ],
+      [
+        "Ġgyrokinetic",
+        31997
+      ],
+      [
+        "citet",
+        31998
+      ],
+      [
+        "apole",
+        31999
+      ]
+    ]
+  },
+  "extras": {
+    "unk_analysis": {
+      "unk_token": "<|unk|>",
+      "unk_id": 2,
+      "checked_tokens": 743,
+      "unk_count": 0,
+      "unk_fraction": 0.0
+    },
+    "rare_analysis": {
+      "rare_threshold": 5,
+      "sample_size": 8,
+      "coverage": 0.0108,
+      "n_unused": 31655,
+      "n_rare": 100,
+      "rare_examples": [
+        [
+          "Ġfollowed",
+          1
+        ],
+        [
+          "Ġ1",
+          1
+        ],
+        [
+          "add",
+          1
+        ],
+        [
+          "Ġdoes",
+          1
+        ],
+        [
+          "ĠEmo",
+          1
+        ],
+        [
+          "ROM",
+          1
+        ],
+        [
+          "Ġrange",
+          1
+        ],
+        [
+          "ĠNO",
+          1
+        ],
+        [
+          "par",
+          1
+        ],
+        [
+          "all",
+          1
+        ],
+        [
+          "place",
+          1
+        ],
+        [
+          "py",
+          1
+        ],
+        [
+          "xt",
+          1
+        ],
+        [
+          "ķ",
+          1
+        ],
+        [
+          "Ń",
+          1
+        ],
+        [
+          "ĠDES",
+          1
+        ],
+        [
+          "Ġlayers",
+          1
+        ],
+        [
+          "ļ",
+          1
+        ],
+        [
+          "Ġof",
+          1
+        ],
+        [
+          "ibonacci",
+          1
+        ],
+        [
+          "Ġ50",
+          1
+        ],
+        [
+          "Ġbet",
+          1
+        ],
+        [
+          "Ġruntime",
+          1
+        ],
+        [
+          "ocab",
+          1
+        ],
+        [
+          "ª",
+          1
+        ]
+      ],
+      "unused_examples": [
+        20480,
+        31370,
+        19179,
+        30084,
+        2754,
+        29252,
+        20993,
+        12547,
+        18968,
+        27230,
+        28751,
+        4041,
+        913,
+        3927,
+        943,
+        20890,
+        22159,
+        23673,
+        11721,
+        12052,
+        29634,
+        23236,
+        18018,
+        29302,
+        11665
+      ]
+    }
+  }
+}
