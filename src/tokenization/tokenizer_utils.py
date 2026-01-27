@@ -343,3 +343,16 @@ def format_token_for_display(token: str) -> str:
             .replace("Ġ", "·")     # middle-dot = space
             .replace("Ċ", "⏎")     # return symbol = newline
             .replace("ĉ", "→"))    # rightwards arrow = tab
+
+
+# --------------------------------------------------------------------------- #
+# Batch helpers
+# --------------------------------------------------------------------------- #
+
+def batch_roundtrip(tokenizer: Tokenizer, texts: list[str]) -> list[RoundtripResult]:
+    """Encode-decode round-trip for a batch of texts.
+
+    Convenience wrapper for repeated round-trip checks. Returns results in
+    input order; does not short-circuit on the first failure.
+    """
+    return [encode_decode_roundtrip(tokenizer, t) for t in texts]
