@@ -16,6 +16,7 @@ keeping memory flat on large corpora.
 from __future__ import annotations
 
 import logging
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -348,6 +349,19 @@ def format_token_for_display(token: str) -> str:
 # --------------------------------------------------------------------------- #
 # Batch helpers
 # --------------------------------------------------------------------------- #
+
+def normalize_unicode(text: str, form: str = "NFC") -> str:
+    """Apply Unicode normalization before encoding.
+
+    Use the same ``form`` as the tokenizer was trained with
+    (see ``TokenizerConfig.normalization``) to guarantee consistent
+    tokenization across train/eval/inference. Passing ``form="none"``
+    is a no-op, provided for symmetry with the config values.
+    """
+    if form == "none":
+        return text
+    return unicodedata.normalize(form, text)
+
 
 def batch_roundtrip(tokenizer: Tokenizer, texts: list[str]) -> list[RoundtripResult]:
     """Encode-decode round-trip for a batch of texts.
